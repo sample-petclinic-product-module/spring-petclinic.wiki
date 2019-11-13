@@ -1,0 +1,1 @@
+[[images/mangan-petclinic-product/petclinic/new-module-product.png]]
