@@ -1,4 +1,4 @@
 Welcome to the spring-petclinic wiki!
 
 
-[[images/mangan-petclinic-product/petclinic/astah/mangan-petclinic-product.astah]]
+[[https://raw.githubusercontent.com/wiki/sample-petclinic-product-module/spring-petclinic/astah/mangan-petclinic-product.asta]]
